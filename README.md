@@ -13,3 +13,9 @@ date +%s > wake.txt && git commit -am "wake" && git push
 ```
 echo "$(date +%s) off" > wake.txt && git commit -am "off" && git push
 ```
+
+Запустить CS2 (действует 10 минут; если ПК выключен, он сначала включится):
+
+```
+echo "$(date +%s) cs2" > wake.txt && git commit -am "cs2" && git push
+```
