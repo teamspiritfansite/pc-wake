@@ -25,3 +25,9 @@ echo "$(date +%s) cs2" > wake.txt && git commit -am "cs2" && git push
 ```
 echo "$(date +%s) tv" > wake.txt && git commit -am "tv" && git push
 ```
+
+Выключить телевизор (действует 3 минуты; бот должен быть один раз привязан командой `/tv_pair`):
+
+```
+echo "$(date +%s) tvoff" > wake.txt && git commit -am "tvoff" && git push
+```
