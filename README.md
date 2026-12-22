@@ -19,3 +19,9 @@ echo "$(date +%s) off" > wake.txt && git commit -am "off" && git push
 ```
 echo "$(date +%s) cs2" > wake.txt && git commit -am "cs2" && git push
 ```
+
+Включить телевизор (действует 10 минут; телевизор один раз выбирается в боте командой `/tv`):
+
+```
+echo "$(date +%s) tv" > wake.txt && git commit -am "tv" && git push
+```
