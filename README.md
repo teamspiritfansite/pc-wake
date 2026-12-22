@@ -31,3 +31,11 @@ echo "$(date +%s) tv" > wake.txt && git commit -am "tv" && git push
 ```
 echo "$(date +%s) tvoff" > wake.txt && git commit -am "tvoff" && git push
 ```
+
+Режим стримера (действует 10 минут; если ПК выключен, он сначала включится): Firefox с Nekto.me, Twitch, DonationAlerts и VK, OBS, TikTok LIVE Studio. Эфир сам не начинается.
+
+```
+echo "$(date +%s) stream" > wake.txt && git commit -am "stream" && git push
+```
+
+Состав режимов лежит на ПК в `tg\pcbot\modes.json`, новые режимы запускаются так же, по имени.
