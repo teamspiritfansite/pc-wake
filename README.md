@@ -32,6 +32,12 @@ echo "$(date +%s) tv" > wake.txt && git commit -am "tv" && git push
 echo "$(date +%s) tvoff" > wake.txt && git commit -am "tvoff" && git push
 ```
 
+Открыть на телевизоре фильм или видео (действует 3 минуты; если телевизор выключен, он сначала включится). Только ссылки https на Netflix и YouTube: сначала найти точную ссылку вида `https://www.netflix.com/title/ID` или `https://www.youtube.com/watch?v=ID`:
+
+```
+echo "$(date +%s) tvopen ССЫЛКА" > wake.txt && git commit -am "tvopen" && git push
+```
+
 Режим стримера (действует 10 минут; если ПК выключен, он сначала включится): Firefox с Nekto.me, Twitch, DonationAlerts и VK, OBS, TikTok LIVE Studio. Эфир сам не начинается.
 
 ```
