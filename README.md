@@ -38,6 +38,12 @@ echo "$(date +%s) tvoff" > wake.txt && git commit -am "tvoff" && git push
 echo "$(date +%s) tvopen ССЫЛКА" > wake.txt && git commit -am "tvopen" && git push
 ```
 
+Нажать кнопки пульта телевизора (действует 3 минуты; только на включённом, до 20 кнопок через запятую): home, back, up, down, left, right, ok, volup, voldown, mute, playpause, play, pause, stop, next, prev, rewind, forward. Закрыть ролик — `back`.
+
+```
+echo "$(date +%s) tvkey down,down,ok" > wake.txt && git commit -am "tvkey" && git push
+```
+
 Режим стримера (действует 10 минут; если ПК выключен, он сначала включится): Firefox с Nekto.me, Twitch, DonationAlerts и VK, OBS, TikTok LIVE Studio. Эфир сам не начинается.
 
 ```
